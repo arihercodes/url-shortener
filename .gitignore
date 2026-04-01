@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+env/
+venv/
+.venv/
+
+# Virtual environment (inside v1/backend)
+v1/backend/test01/
+
+# Environment variables (real secrets)
+v1/backend/.env
+v1/frontend/.env
+
+# Database
+*.db
+*.sqlite
+
+# Frontend dependencies and build
+v1/frontend/node_modules/
+v1/frontend/build/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

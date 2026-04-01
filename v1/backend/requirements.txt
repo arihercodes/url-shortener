@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+sqlalchemy
+pymysql
+redis
+celery
+python-multipart
+pydantic-settings
+qrcode
+requests
+passlib[bcrypt]
+python-jose[cryptography]
+user-agents
